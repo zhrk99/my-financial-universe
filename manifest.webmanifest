@@ -1,0 +1,17 @@
+{
+  "name": "My Financial Universe",
+  "short_name": "Financial Universe",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#f6f6fc",
+  "theme_color": "#8d7bc7",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
